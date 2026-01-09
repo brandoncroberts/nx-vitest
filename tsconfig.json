@@ -5,6 +5,9 @@
   "references": [
     {
       "path": "./apps/nx-vitest"
+    },
+    {
+      "path": "./lib/shared"
     }
   ]
 }
